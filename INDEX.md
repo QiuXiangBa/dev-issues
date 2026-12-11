@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 90 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 91 条。
 
 ## ai-tools
 
@@ -18,6 +18,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| solved | 2026-12-11 | [腾讯智聆把 p.e 拆成两个词，单词评测返回 4104](issues/common/2026-12-11-tencent-soe-dotted-initialism.md) | ios, android | tencent-cloud, soe, speech-evaluation, ref-text, initialism, error-4104 |
 | workaround | 2026-12-03 | [Android 37.1 模拟器持续 offline，avdmanager 生成的 target 为 android-0](issues/common/2026-12-03-avdmanager-android-zero-target.md) | android | android-emulator, avdmanager, adb, apple-silicon, hvf |
 | workaround | 2026-11-24 | [ArkUI 组件自定义 getter 在转译后缺失，系统返回键跳过弹层](issues/common/2026-11-24-arkui-component-getter-omitted.md) |  | harmonyos, arkui, arkts, getter, transpilation, back-navigation |
 | workaround | 2026-11-20 | [HarmonyOS 部分 SVG 图形在模拟器中缺失：离线转透明 PNG 规避](issues/common/2026-11-20-harmony-svg-partial-rendering.md) |  | harmonyos, arkts, arkui, svg, image, rasterization, visual-testing |
