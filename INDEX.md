@@ -1,11 +1,12 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 91 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 92 条。
 
 ## ai-tools
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| solved | 2026-12-14 | [升级 Codex CLI 后，Multica 刷新模型仍显示旧列表](issues/ai-tools/2026-12-14-multica-codex-model-cache.md) |  | macos, multica, codex, cli, model-cache, daemon |
 | workaround | 2026-11-16 | [Magpie 自动填写密钥后获取模型报 401：真实粘贴同步输入状态](issues/ai-tools/2026-11-16-magpie-key-input-state-401.md) |  | magpie, codex, cua, macos, wails, webview, input-events, api-key, http-401 |
 | solved | 2026-11-12 | [Magpie 接入 Claude Code 扩展时旧模型环境变量覆盖配置](issues/ai-tools/2026-11-12-magpie-vscode-claude-env-override.md) |  | magpie, vscode, claude-code, environment-variables, model-routing, streaming |
 | solved | 2026-11-12 | [Codex 操作飞书多维表格批量粘贴错位：确认网格选区、保留双格式剪贴板并回读校验](issues/ai-tools/2026-11-12-feishu-grid-paste-focus-recovery.md) | web | codex, cua, feishu, bitable, clipboard, html, grid-selection, data-validation |
