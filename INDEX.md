@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 92 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 93 条。
 
 ## ai-tools
 
@@ -19,6 +19,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2026-12-19 | [macOS 上 Mountee 将 NTFS 卷显示为 Untitled 且可用空间为 0 B](issues/common/2026-12-19-macos-mountee-ntfs-zero-free-space.md) |  | macos, ntfs, fskit, mountee, ntfstool, sqlite, wal |
 | solved | 2026-12-11 | [腾讯智聆把 p.e 拆成两个词，单词评测返回 4104](issues/common/2026-12-11-tencent-soe-dotted-initialism.md) | ios, android | tencent-cloud, soe, speech-evaluation, ref-text, initialism, error-4104 |
 | workaround | 2026-12-03 | [Android 37.1 模拟器持续 offline，avdmanager 生成的 target 为 android-0](issues/common/2026-12-03-avdmanager-android-zero-target.md) | android | android-emulator, avdmanager, adb, apple-silicon, hvf |
 | workaround | 2026-11-24 | [ArkUI 组件自定义 getter 在转译后缺失，系统返回键跳过弹层](issues/common/2026-11-24-arkui-component-getter-omitted.md) |  | harmonyos, arkui, arkts, getter, transpilation, back-navigation |
