@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 93 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 94 条。
 
 ## ai-tools
 
@@ -19,6 +19,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2026-12-22 | [FFmpeg 9 导出 H.264 时 BT.709 三原色和传递特性仍显示 unknown](issues/common/2026-12-22-ffmpeg-h264-bt709-color-tags.md) |  | ffmpeg, h264, bt709, mp4, color-metadata, libx264 |
 | workaround | 2026-12-19 | [macOS 上 Mountee 将 NTFS 卷显示为 Untitled 且可用空间为 0 B](issues/common/2026-12-19-macos-mountee-ntfs-zero-free-space.md) |  | macos, ntfs, fskit, mountee, ntfstool, sqlite, wal |
 | solved | 2026-12-11 | [腾讯智聆把 p.e 拆成两个词，单词评测返回 4104](issues/common/2026-12-11-tencent-soe-dotted-initialism.md) | ios, android | tencent-cloud, soe, speech-evaluation, ref-text, initialism, error-4104 |
 | workaround | 2026-12-03 | [Android 37.1 模拟器持续 offline，avdmanager 生成的 target 为 android-0](issues/common/2026-12-03-avdmanager-android-zero-target.md) | android | android-emulator, avdmanager, adb, apple-silicon, hvf |
