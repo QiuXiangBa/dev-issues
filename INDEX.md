@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 96 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 97 条。
 
 ## ai-tools
 
@@ -19,6 +19,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2026-12-23 | [macOS 上 Mihomo 测试 TUIC v5 超时，切换出站网卡后出现 x509 名称不匹配](issues/common/2026-12-23-mihomo-tuic-tun-tls.md) |  | macos, mihomo, tuic, tun, quic, tls, x509, certificate-pinning |
 | workaround | 2026-12-22 | [Julius 强制对齐时长停顿后的音素时间戳提前](issues/common/2026-12-22-julius-long-pause-misalignment.md) |  | julius, segmentation-kit, forced-alignment, silence, audio |
 | workaround | 2026-12-22 | [Apple Silicon 编译 Julius 4.6 时 bit&#95;AVX 和 bit&#95;FMA 未声明](issues/common/2026-12-22-julius-apple-silicon-disable-neon.md) |  | julius, macos, apple-silicon, arm64, neon, simd, cpuid |
 | workaround | 2026-12-22 | [FFmpeg 9 导出 H.264 时 BT.709 三原色和传递特性仍显示 unknown](issues/common/2026-12-22-ffmpeg-h264-bt709-color-tags.md) |  | ffmpeg, h264, bt709, mp4, color-metadata, libx264 |
