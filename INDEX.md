@@ -1,11 +1,12 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 97 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 98 条。
 
 ## ai-tools
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2026-12-23 | [Figma 云端 MCP 报 read-only mode 时，用已获编辑权限的桌面插件写入并回读验证](issues/ai-tools/2026-12-23-figma-mcp-readonly-desktop-plugin.md) | web | figma, mcp, use-figma, read-only, desktop-plugin, macos |
 | solved | 2026-12-14 | [升级 Codex CLI 后，Multica 刷新模型仍显示旧列表](issues/ai-tools/2026-12-14-multica-codex-model-cache.md) |  | macos, multica, codex, cli, model-cache, daemon |
 | workaround | 2026-11-16 | [Magpie 自动填写密钥后获取模型报 401：真实粘贴同步输入状态](issues/ai-tools/2026-11-16-magpie-key-input-state-401.md) |  | magpie, codex, cua, macos, wails, webview, input-events, api-key, http-401 |
 | solved | 2026-11-12 | [Magpie 接入 Claude Code 扩展时旧模型环境变量覆盖配置](issues/ai-tools/2026-11-12-magpie-vscode-claude-env-override.md) |  | magpie, vscode, claude-code, environment-variables, model-routing, streaming |
