@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 98 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 99 条。
 
 ## ai-tools
 
@@ -20,6 +20,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2026-12-25 | [faster-whisper 传入 metadata&#95;errors 导致 PyAV 打开音频失败](issues/common/2026-12-25-faster-whisper-pyav-metadata-errors.md) |  | faster-whisper, pyav, metadata-errors, asr, ffmpeg, audio-decoding |
 | workaround | 2026-12-23 | [macOS 上 Mihomo 测试 TUIC v5 超时，切换出站网卡后出现 x509 名称不匹配](issues/common/2026-12-23-mihomo-tuic-tun-tls.md) |  | macos, mihomo, tuic, tun, quic, tls, x509, certificate-pinning |
 | workaround | 2026-12-22 | [Julius 强制对齐时长停顿后的音素时间戳提前](issues/common/2026-12-22-julius-long-pause-misalignment.md) |  | julius, segmentation-kit, forced-alignment, silence, audio |
 | workaround | 2026-12-22 | [Apple Silicon 编译 Julius 4.6 时 bit&#95;AVX 和 bit&#95;FMA 未声明](issues/common/2026-12-22-julius-apple-silicon-disable-neon.md) |  | julius, macos, apple-silicon, arm64, neon, simd, cpuid |
