@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 100 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 101 条。
 
 ## ai-tools
 
@@ -21,6 +21,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| solved | 2026-12-27 | [FFmpeg 合成同屏视频时进度条在章节切换首帧变暗](issues/common/2026-12-27-ffmpeg-progress-bar-edge-dimming.md) |  | ffmpeg, libx264, h264, progress-bar, edge-dimming, video-overlay, pyav |
 | workaround | 2026-12-25 | [faster-whisper 传入 metadata&#95;errors 导致 PyAV 打开音频失败](issues/common/2026-12-25-faster-whisper-pyav-metadata-errors.md) |  | faster-whisper, pyav, metadata-errors, asr, ffmpeg, audio-decoding |
 | workaround | 2026-12-23 | [macOS 上 Mihomo 测试 TUIC v5 超时，切换出站网卡后出现 x509 名称不匹配](issues/common/2026-12-23-mihomo-tuic-tun-tls.md) |  | macos, mihomo, tuic, tun, quic, tls, x509, certificate-pinning |
 | workaround | 2026-12-22 | [Julius 强制对齐时长停顿后的音素时间戳提前](issues/common/2026-12-22-julius-long-pause-misalignment.md) |  | julius, segmentation-kit, forced-alignment, silence, audio |
