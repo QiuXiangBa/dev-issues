@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 101 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 102 条。
 
 ## ai-tools
 
@@ -117,6 +117,12 @@
 | solved | 2026-09-08 | [模拟器 Keychain 中的 mock token 跨构建残留导致 live 构建 401 登出](issues/swift/2026-09-08-simulator-keychain-token-persists.md) | ios | simulator, keychain, mock, auth, 401, simctl |
 | solved | 2026-09-08 | [#Preview 引用 #if DEBUG 符号导致 Release 构建失败](issues/swift/2026-09-08-preview-debug-only-symbol-release-build.md) | ios | swiftui, preview, release-build, xcodebuild, debug-macro |
 | solved | 2026-09-08 | [NavigationLink destination 视图的 init 随父视图每次 body 求值重复执行](issues/swift/2026-09-08-navigationlink-destination-eager-init.md) | ios | swiftui, navigationlink, performance, main-thread, state, disk-io |
+
+## web
+
+| 状态 | 日期 | 标题 | 端 | 标签 |
+|---|---|---|---|---|
+| solved | 2026-12-27 | [Canvas 放大精灵图时相邻帧渗入透明区域](issues/web/2026-12-27-canvas-sprite-atlas-bleed.md) | web | canvas, drawimage, sprite-sheet, texture-bleeding, hidpi, alpha |
 
 ## wechat-mp
 
