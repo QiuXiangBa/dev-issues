@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 102 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 103 条。
 
 ## ai-tools
 
@@ -122,6 +122,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| solved | 2026-12-28 | [Canvas 角色切换动作时衣服变色或身形跳变](issues/web/2026-12-28-canvas-sprite-arm-overlay.md) | web | canvas, sprite-sheet, clip-path, compositing, animation, hidpi |
 | solved | 2026-12-27 | [Canvas 放大精灵图时相邻帧渗入透明区域](issues/web/2026-12-27-canvas-sprite-atlas-bleed.md) | web | canvas, drawimage, sprite-sheet, texture-bleeding, hidpi, alpha |
 
 ## wechat-mp
