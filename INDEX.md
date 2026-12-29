@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 106 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 107 条。
 
 ## ai-tools
 
@@ -122,6 +122,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| solved | 2026-12-29 | [Web Animations 弹窗展开途中返回时先跳到最大高度](issues/web/2026-12-29-dialog-animation-reversal.md) | web, h5 | web-animations, dialog, interruption, vue, playwright |
 | solved | 2026-12-28 | [Playwright 模拟时钟下首次测量元素位置偶尔发生亚像素偏移](issues/web/2026-12-28-playwright-clock-resize-observer.md) | web | playwright, resize-observer, web-fonts, layout, clock, flaky-test |
 | solved | 2026-12-28 | [小屏原生 dialog 打开时自动滚到末尾，标题和开头不可见](issues/web/2026-12-28-dialog-initial-focus-scroll.md) | web, h5 | dialog, showmodal, focus, scroll, accessibility, playwright |
 | solved | 2026-12-28 | [Canvas 角色切换动作时衣服变色或身形跳变](issues/web/2026-12-28-canvas-sprite-arm-overlay.md) | web | canvas, sprite-sheet, clip-path, compositing, animation, hidpi |
