@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 105 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 106 条。
 
 ## ai-tools
 
@@ -123,6 +123,7 @@
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
 | solved | 2026-12-28 | [Playwright 模拟时钟下首次测量元素位置偶尔发生亚像素偏移](issues/web/2026-12-28-playwright-clock-resize-observer.md) | web | playwright, resize-observer, web-fonts, layout, clock, flaky-test |
+| solved | 2026-12-28 | [小屏原生 dialog 打开时自动滚到末尾，标题和开头不可见](issues/web/2026-12-28-dialog-initial-focus-scroll.md) | web, h5 | dialog, showmodal, focus, scroll, accessibility, playwright |
 | solved | 2026-12-28 | [Canvas 角色切换动作时衣服变色或身形跳变](issues/web/2026-12-28-canvas-sprite-arm-overlay.md) | web | canvas, sprite-sheet, clip-path, compositing, animation, hidpi |
 | solved | 2026-12-28 | [Canvas 分层动画抬臂时肩线出现尖角，袖子接缝像贴片](issues/web/2026-12-28-canvas-shoulder-seam-continuity.md) | web | canvas, character-animation, shoulder, seam, bezier, compositing, regression-test |
 | solved | 2026-12-27 | [Canvas 放大精灵图时相邻帧渗入透明区域](issues/web/2026-12-27-canvas-sprite-atlas-bleed.md) | web | canvas, drawimage, sprite-sheet, texture-bleeding, hidpi, alpha |
