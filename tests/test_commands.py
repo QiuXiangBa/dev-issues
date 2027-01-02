@@ -10,7 +10,7 @@ import tempfile
 import unittest
 
 SOURCE = Path(__file__).resolve().parent.parent
-SAMPLE = "issues/ai-tools/2026-09-08-tool-use-json-truncated.md"
+SAMPLE = "issues/ai-tools/2026-01-01-tool-use.md"
 
 
 class Workspace(unittest.TestCase):
@@ -19,11 +19,20 @@ class Workspace(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.base = Path(self.temp.name).resolve()
         self.root = self.base / "repo with spaces"
-        shutil.copytree(SOURCE, self.root, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+        # Searches and last-record deletion need a stable library, independent of real issues.
+        for directory in ("scripts", "templates", "claude"):
+            shutil.copytree(SOURCE / directory, self.root / directory,
+                            ignore=shutil.ignore_patterns("__pycache__"))
+        for name in ("README.md", ".gitignore"):
+            shutil.copyfile(SOURCE / name, self.root / name)
+        sample = self.root / SAMPLE
+        sample.parent.mkdir(parents=True)
+        shutil.copyfile(SOURCE / "tests" / "fixtures" / SAMPLE, sample)
         self.env = dict(os.environ, GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull,
                         GIT_TERMINAL_PROMPT="0", GIT_AUTHOR_NAME="Test", GIT_AUTHOR_EMAIL="test@example.com",
                         GIT_COMMITTER_NAME="Test", GIT_COMMITTER_EMAIL="test@example.com",
                         GIT_EDITOR="true", GIT_MERGE_AUTOEDIT="no")
+        self.command("index")
 
     def run_command(self, *args, root=None, ok=True):
         result = subprocess.run(args, cwd=root or self.root, env=self.env,
@@ -52,7 +61,6 @@ class Workspace(unittest.TestCase):
         return path.relative_to(root).as_posix()
 
     def init_remote(self):
-        self.command("index")
         self.git("init", "-b", "main")
         self.git("add", ".")
         self.git("commit", "-m", "initial")
