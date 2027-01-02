@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 112 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 113 条。
 
 ## ai-tools
 
@@ -21,6 +21,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2027-01-02 | [macOS 在 4T NTFS 外接盘上独占改名失败（RENAME&#95;EXCL，Errno 45）](issues/common/2027-01-02-macos-ntfs-exclusive-rename.md) |  | macos, ntfs, ntfstool, renamex-np, rename-excl, enotsup, file-transfer |
 | workaround | 2026-12-31 | [Chrome 导出 PDF 的汉字被映射成部首，姓名显示正常却无法搜索](issues/common/2026-12-31-chrome-pdf-cjk-radical-search.md) | web | pdf, chromium, playwright, cjk, unicode, tounicode, pypdf, pdf-search |
 | solved | 2026-12-27 | [FFmpeg 合成同屏视频时进度条在章节切换首帧变暗](issues/common/2026-12-27-ffmpeg-progress-bar-edge-dimming.md) |  | ffmpeg, libx264, h264, progress-bar, edge-dimming, video-overlay, pyav |
 | workaround | 2026-12-25 | [faster-whisper 传入 metadata&#95;errors 导致 PyAV 打开音频失败](issues/common/2026-12-25-faster-whisper-pyav-metadata-errors.md) |  | faster-whisper, pyav, metadata-errors, asr, ffmpeg, audio-decoding |
