@@ -1,6 +1,6 @@
 # 索引
 
-由 `scripts/index.sh` 自动生成，不要手改。共 108 条。
+由 `scripts/index.sh` 自动生成，不要手改。共 112 条。
 
 ## ai-tools
 
@@ -21,9 +21,12 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| workaround | 2026-12-31 | [Chrome 导出 PDF 的汉字被映射成部首，姓名显示正常却无法搜索](issues/common/2026-12-31-chrome-pdf-cjk-radical-search.md) | web | pdf, chromium, playwright, cjk, unicode, tounicode, pypdf, pdf-search |
 | solved | 2026-12-27 | [FFmpeg 合成同屏视频时进度条在章节切换首帧变暗](issues/common/2026-12-27-ffmpeg-progress-bar-edge-dimming.md) |  | ffmpeg, libx264, h264, progress-bar, edge-dimming, video-overlay, pyav |
 | workaround | 2026-12-25 | [faster-whisper 传入 metadata&#95;errors 导致 PyAV 打开音频失败](issues/common/2026-12-25-faster-whisper-pyav-metadata-errors.md) |  | faster-whisper, pyav, metadata-errors, asr, ffmpeg, audio-decoding |
 | workaround | 2026-12-23 | [macOS 上 Mihomo 测试 TUIC v5 超时，切换出站网卡后出现 x509 名称不匹配](issues/common/2026-12-23-mihomo-tuic-tun-tls.md) |  | macos, mihomo, tuic, tun, quic, tls, x509, certificate-pinning |
+| workaround | 2026-12-23 | [macOS 自启动时 LaunchAgent 写入外接盘报 Operation not permitted](issues/common/2026-12-23-macos-launchagent-external-drive-permission.md) |  | macos, launchagent, launchd, external-drive, permissions, ntfs, ntfstool, python, sqlite, wal |
+| workaround | 2026-12-22 | [Julius 强制对齐在全零静音处提示 no nodes left in beam](issues/common/2026-12-22-julius-silent-padding-beam-failure.md) |  | julius, segmentation-kit, forced-alignment, silence, dither, audio |
 | workaround | 2026-12-22 | [Julius 强制对齐时长停顿后的音素时间戳提前](issues/common/2026-12-22-julius-long-pause-misalignment.md) |  | julius, segmentation-kit, forced-alignment, silence, audio |
 | workaround | 2026-12-22 | [Apple Silicon 编译 Julius 4.6 时 bit&#95;AVX 和 bit&#95;FMA 未声明](issues/common/2026-12-22-julius-apple-silicon-disable-neon.md) |  | julius, macos, apple-silicon, arm64, neon, simd, cpuid |
 | workaround | 2026-12-22 | [FFmpeg 9 导出 H.264 时 BT.709 三原色和传递特性仍显示 unknown](issues/common/2026-12-22-ffmpeg-h264-bt709-color-tags.md) |  | ffmpeg, h264, bt709, mp4, color-metadata, libx264 |
@@ -122,6 +125,7 @@
 
 | 状态 | 日期 | 标题 | 端 | 标签 |
 |---|---|---|---|---|
+| solved | 2026-12-30 | [@napi-rs/canvas 加载含 SVG 元数据的 PNG 时误报 Invalid SVG image](issues/web/2026-12-30-canvas-png-metadata-svg-misclassification.md) | backend | nodejs, napi-rs-canvas, loadimage, png, svg, cabx, metadata, sharp, imagedata, video-export |
 | solved | 2026-12-29 | [Playwright 检测页面过渡时被上次点击的动画干扰](issues/web/2026-12-29-playwright-isolate-transition-animations.md) | web, h5 | playwright, web-animations, getanimations, transition, flaky-test |
 | solved | 2026-12-29 | [Web Animations 弹窗展开途中返回时先跳到最大高度](issues/web/2026-12-29-dialog-animation-reversal.md) | web, h5 | web-animations, dialog, interruption, vue, playwright |
 | solved | 2026-12-28 | [Playwright 模拟时钟下首次测量元素位置偶尔发生亚像素偏移](issues/web/2026-12-28-playwright-clock-resize-observer.md) | web | playwright, resize-observer, web-fonts, layout, clock, flaky-test |
