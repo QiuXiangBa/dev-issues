@@ -60,4 +60,3 @@ def corrected(cp):
 - [Unicode 康熙部首码表](https://www.unicode.org/charts/PDF/U2F00.pdf)
 - [Unicode 中日韩部首补充码表](https://www.unicode.org/charts/PDF/U2E80.pdf)
 - [pypdf PdfWriter 接口](https://pypdf.readthedocs.io/en/stable/modules/PdfWriter.html)
-
